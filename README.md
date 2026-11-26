@@ -15,6 +15,24 @@
 | Proyek         | Tugas Besar Machine Learning - Part 3  |
 
 
+# Informasi Link Proyek
+
+| Tautan                                | URL                                                                       | Keterangan                                                                                                   |
+| :------------------------------------ | :------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------- |
+| Google Colab (notebook)               | https://colab.research.google.com/drive/1APylRNPgSMM0hf10dspukE1ViTSdwILT | Notebook pelatihan model Part 3 (salinan di `notebooks/Tugas_Besar_Machine_Learning_Part3.ipynb`).           |
+| GitHub (repository)                   | https://github.com/yudiahmadtaqiyyudin/smartclinic-no-show-predictor      | Repository source code aplikasi, model `.pth`, notebook, laporan Part 3, dan presentasi finalisasi.          |
+| YouTube (video presentasi finalisasi) | https://youtu.be/08QYAR1ihUg                                              | Video presentasi Tugas Besar Finalisasi; tautannya juga ada di slide 13 pada PDF/PPTX presentasi.            |
+| YouTube (video tambahan)              | https://youtu.be/3amPcP4VwmY                                              | Video YouTube kedua untuk proyek ini.                                                                        |
+
+## Dokumen dalam repository
+
+| Dokumen                                  | Lokasi                                                                                                                                                                                                                                 |
+| :--------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Presentasi finalisasi (PowerPoint)       | [`docs/Presentasi_Tugas_Besar_Finalisasi/Presentasi_Finalisasi_Machine_Learning.pptx`](docs/Presentasi_Tugas_Besar_Finalisasi/Presentasi_Finalisasi_Machine_Learning.pptx)                                                             |
+| Presentasi finalisasi (PDF, 13 halaman)  | [`docs/Presentasi_Tugas_Besar_Finalisasi/Presentasi_Finalisasi_Machine_Learning.pdf`](docs/Presentasi_Tugas_Besar_Finalisasi/Presentasi_Finalisasi_Machine_Learning.pdf)                                                                 |
+| Laporan Tugas Besar Part 3 (PDF)         | [`docs/Presentasi_Part_3/Laporan_Tugas_Besar_Machine_Learning_Part_3_Yudi_Ahmad_Taqiyyudin_202343501555_X7J.pdf`](docs/Presentasi_Part_3/Laporan_Tugas_Besar_Machine_Learning_Part_3_Yudi_Ahmad_Taqiyyudin_202343501555_X7J.pdf)           |
+| Laporan Tugas Besar Part 3 (Word)        | [`docs/Presentasi_Part_3/Laporan_Tugas_Besar_Machine_Learning_Part_3_Yudi_Ahmad_Taqiyyudin_202343501555_X7J.docx`](docs/Presentasi_Part_3/Laporan_Tugas_Besar_Machine_Learning_Part_3_Yudi_Ahmad_Taqiyyudin_202343501555_X7J.docx)       |
+
 Aplikasi Streamlit untuk memperkirakan kemungkinan pasien rawat jalan **hadir** atau **tidak hadir** pada jadwal
 konsultasi, menggunakan model PyTorch (MLP) yang disimpan dalam file `model/model_no_show.pth`.
 Proyek ini adalah **Tugas Besar Machine Learning - Part 3** (lanjutan Part 1 dan Part 2).
@@ -46,15 +64,24 @@ smartclinic-no-show-predictor/
 ├── app.py                     # aplikasi Streamlit
 ├── model/model_no_show.pth    # checkpoint PyTorch (bobot + konfigurasi + preprocessing)
 ├── src/
+│   ├── __init__.py
 │   ├── preprocessing.py       # pembersihan data, fitur waktu, encoding/scaling
 │   ├── model_architecture.py  # arsitektur MLP
 │   └── prediction.py          # memuat .pth, validasi input, prediksi
-├── notebooks/Tugas_Besar_Machine_Learning_Part3.ipynb   # notebook Google Colab (training + simpan .pth + download)
+├── notebooks/
+│   ├── Tugas_Besar_Machine_Learning_Part3.ipynb               # notebook Google Colab (training + simpan .pth + download)
+│   └── Tugas_Besar_Machine_Learning_Part3.ipynb - Colab.pdf   # hasil cetak notebook dari Colab
 ├── scripts/                   # train.py, verify_model.py, make_report.py
-├── reports/                   # comparison_part2_vs_part3.csv, evaluation/ (metrik dan grafik)
-├── tests/                     # pengujian otomatis (pytest)
+├── reports/
+│   ├── comparison_part2_vs_part3.csv
+│   └── evaluation/            # metrik (JSON), train_log.txt, dan grafik (loss, confusion matrix, perbandingan)
+├── tests/                     # pengujian otomatis (pytest): conftest.py, test_app.py, test_prediction.py
 ├── data/                      # letakkan CSV Kaggle (opsional, lihat data/README.md)
-├── assets/  docs/screenshots/ # Berisi dokument yang dibutuhkan dari tugas besar part 3 (screenshot dan file pdf tugas)
+├── docs/
+│   ├── Presentasi_Part_3/                    # laporan Tugas Besar Part 3 (.docx dan .pdf)
+│   ├── Presentasi_Tugas_Besar_Finalisasi/    # presentasi finalisasi (.pptx dan .pdf, memuat link YouTube, Colab, GitHub)
+│   └── screenshots/                          # screenshot Colab, aplikasi, dan repository GitHub
+├── assets/
 ├── requirements.txt  requirements-train.txt  .gitignore  README.md
 └── .streamlit/config.toml
 ```
