@@ -22,7 +22,7 @@
 | Google Colab (notebook)               | https://colab.research.google.com/drive/1APylRNPgSMM0hf10dspukE1ViTSdwILT | Notebook pelatihan model Part 3 (salinan di `notebooks/Tugas_Besar_Machine_Learning_Part3.ipynb`).  |
 | GitHub (repository)                   | https://github.com/yudiahmadtaqiyyudin/smartclinic-no-show-predictor      | Repository source code aplikasi, model `.pth`, notebook, laporan Part 3, dan presentasi finalisasi. |
 | YouTube (video presentasi finalisasi) | https://youtu.be/08QYAR1ihUg                                              | Video presentasi Tugas Besar Finalisasi; tautannya juga ada di slide 13 pada PDF/PPTX presentasi.   |
-| YouTube (video tambahan)              | https://youtu.be/3amPcP4VwmY                                              | TugasBesar_MachineLearning_PART-01_YUDI AHMAD TAQIYYUDIN_202343501555 (X7J)                         |
+| YouTube                               | https://youtu.be/3amPcP4VwmY                                              | TugasBesar_MachineLearning_PART-01_YUDI AHMAD TAQIYYUDIN_202343501555 (X7J)                         |
 
 ## Dokumen dalam repository
 
