@@ -14,6 +14,17 @@
 | Dosen Pengampu | Ahmadi, S.Kom., M.T.I.                 |
 | Proyek         | Tugas Besar Machine Learning - Part 3  |
 
+
+# Informasi Link Proyek
+
+| Tautan       | Isi yang dipakai di slide 13 dan PDF                                      | Status                                                                                               |
+| :----------- | :------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------- |
+| Google Colab | https://colab.research.google.com/drive/1APylRNPgSMM0hf10dspukE1ViTSdwILT | Diambil dari tautan pada berkas `notebooks/Tugas_Besar_Machine_Learning_Part3.ipynb - Colab.pdf`. ** |
+| GitHub       | https://github.com/yudiahmadtaqiyyudin/smartclinic-no-show-predictor      | Sesuai `git remote origin` di proyek.                                                                |
+| YouTube      | https://youtu.be/08QYAR1ihUg                                              | Sudah dimasukkan ke slide 13 dan PDF dan .pptx.                                                      |
+
+
+
 Aplikasi Streamlit untuk memperkirakan kemungkinan pasien rawat jalan **hadir** atau **tidak hadir** pada jadwal
 konsultasi, menggunakan model PyTorch (MLP) yang disimpan dalam file `model/model_no_show.pth`.
 Proyek ini adalah **Tugas Besar Machine Learning - Part 3** (lanjutan Part 1 dan Part 2).
