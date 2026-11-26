@@ -12,17 +12,17 @@
 | Universitas    | Universitas Indraprasta PGRI (UNINDRA) |
 | Mata Kuliah    | Machine Learning                       |
 | Dosen Pengampu | Ahmadi, S.Kom., M.T.I.                 |
-| Proyek         | Tugas Besar Machine Learning - Part 3  |
+| Proyek         | Tugas Besar Machine Learning           |
 
 
 # Informasi Link Proyek
 
-| Tautan                                | URL                                                                       | Keterangan                                                                                                   |
-| :------------------------------------ | :------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------- |
-| Google Colab (notebook)               | https://colab.research.google.com/drive/1APylRNPgSMM0hf10dspukE1ViTSdwILT | Notebook pelatihan model Part 3 (salinan di `notebooks/Tugas_Besar_Machine_Learning_Part3.ipynb`).           |
-| GitHub (repository)                   | https://github.com/yudiahmadtaqiyyudin/smartclinic-no-show-predictor      | Repository source code aplikasi, model `.pth`, notebook, laporan Part 3, dan presentasi finalisasi.          |
-| YouTube (video presentasi finalisasi) | https://youtu.be/08QYAR1ihUg                                              | Video presentasi Tugas Besar Finalisasi; tautannya juga ada di slide 13 pada PDF/PPTX presentasi.            |
-| YouTube (video tambahan)              | https://youtu.be/3amPcP4VwmY                                              | Video YouTube kedua untuk proyek ini.                                                                        |
+| Tautan                                | URL                                                                       | Keterangan                                                                                          |
+| :------------------------------------ | :------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------------- |
+| Google Colab (notebook)               | https://colab.research.google.com/drive/1APylRNPgSMM0hf10dspukE1ViTSdwILT | Notebook pelatihan model Part 3 (salinan di `notebooks/Tugas_Besar_Machine_Learning_Part3.ipynb`).  |
+| GitHub (repository)                   | https://github.com/yudiahmadtaqiyyudin/smartclinic-no-show-predictor      | Repository source code aplikasi, model `.pth`, notebook, laporan Part 3, dan presentasi finalisasi. |
+| YouTube (video presentasi finalisasi) | https://youtu.be/08QYAR1ihUg                                              | Video presentasi Tugas Besar Finalisasi; tautannya juga ada di slide 13 pada PDF/PPTX presentasi.   |
+| YouTube (video tambahan)              | https://youtu.be/3amPcP4VwmY                                              | TugasBesar_MachineLearning_PART-01_YUDI AHMAD TAQIYYUDIN_202343501555 (X7J)                         |
 
 ## Dokumen dalam repository
 
@@ -35,7 +35,7 @@
 
 Aplikasi Streamlit untuk memperkirakan kemungkinan pasien rawat jalan **hadir** atau **tidak hadir** pada jadwal
 konsultasi, menggunakan model PyTorch (MLP) yang disimpan dalam file `model/model_no_show.pth`.
-Proyek ini adalah **Tugas Besar Machine Learning - Part 3** (lanjutan Part 1 dan Part 2).
+Proyek ini adalah **Tugas Besar Machine Learning - Part 3** dan **Tugas Besar Finalisasi** (lanjutan Part 1 dan Part 2).
 
 > **Catatan akademik:** hasil prediksi berupa estimasi probabilitas, bukan kepastian, dan tidak boleh menjadi satu-satunya
 > dasar keputusan klinis atau pembatalan janji temu otomatis.
@@ -45,6 +45,7 @@ Proyek ini adalah **Tugas Besar Machine Learning - Part 3** (lanjutan Part 1 dan
 - Part 1: merancang ide SmartClinic No-Show Predictor (kerangka CRISP-DM).
 - Part 2: preprocessing, pemodelan dan tuning Logistic Regression, Decision Tree, Random Forest (scikit-learn).
 - Part 3: portasi ke **PyTorch**, penyimpanan model `.pth`, dan aplikasi dengan User Interface.
+- Tugas Besari Finalisasi: SmartClinic No-Show Predictor-Presentasi Tugas Besar Machine Learning (Ide, Model, & Demo Aplikasi)
 
 ## Perbedaan Part 2 dan Part 3
 
@@ -145,37 +146,6 @@ python scripts/train.py --data data/KaggleV2-May-2016.csv
 ```
 
 Dataset: Kaggle, _Medical Appointment No Shows_ (`KaggleV2-May-2016.csv`).
-
-## Menjalankan Streamlit
-
-A. Membuat virtual environment
-python -m venv .venv
-
-B. Mengaktifkan environment
-.venv\Scripts\Activate.ps1
-
-Jika PowerShell menolak aktivasi:
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-
-Kemudian ulangi perintah aktivasi.
-
-C. Menginstal library
-pip install -r requirements.txt
-
-D. Ganti model dengan model hasil Colab
-
-Salin file model_no_show.pth yang baru saja diunduh ke:
-model/model_no_show.pth
-
-Pilih Replace apabila Windows meminta konfirmasi.
-
-E. Jalankan pengujian
-python -m pytest tests -q
-
-Targetnya seluruh pengujian lulus.
-
-F. Jalankan aplikasi
-streamlit run app.py
 
 ## Informasi pengembang
 
